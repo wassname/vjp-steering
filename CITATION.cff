@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use vjp-steering in your research, please cite it as below."
+type: software
+title: "vjp-steering: contrastive steering vectors from vector-Jacobian products"
+authors:
+  - family-names: Clark
+    given-names: Michael J.
+    alias: wassname
+    affiliation: "AI Safety ANZ"
+    orcid: "https://orcid.org/0009-0008-9023-8720"
+repository-code: "https://github.com/wassname/vjp-steering"
+url: "https://wassname.github.io/vjp-steering/"
+license: Apache-2.0
+abstract: "Contrastive steering vectors extracted via vector-Jacobian products (VJP), evaluated as dose-response Pareto frontiers of steering effect against off-axis damage."
+keywords:
+  - mechanistic-interpretability
+  - activation-steering
+  - jacobian
+  - vjp
